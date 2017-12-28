@@ -17,4 +17,6 @@ However, one problem with a self-signed SSL certificate is that the browsers wil
 - Unlock the access to the keychain by clicking on the big lock icon
 - Select the "System" keychains and drag and drop `wp-locker-crt.pem` from the `ssl/cert` directory into the application window
 - Right-click on the certificate and select "Get Info"
-- Select "Always Trust" for the Secure Socket Layers (SSL) option
+- Select "Always Trust" for the "Secure Socket Layers (SSL)" option
+
+Once it's set, refresh the site in the browser; the green padlock should now appear on our localhost site.
