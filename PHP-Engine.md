@@ -2,7 +2,8 @@ By default, WP-Docker will run the localhost with PHP 7.2. If you'd like to swit
 
 Here is an example of changing it to PHP 5.6:
 
-```FROM tfirdaus/wp-docklines:php5.6-apache
+```
+FROM tfirdaus/wp-docklines:php5.6-apache
 
 COPY ./config/wp-locker-php.ini /usr/local/etc/php/conf.d/
 COPY ./config/wp-config-sample.php /usr/src/wordpress/
@@ -17,6 +18,7 @@ RUN a2enmod ssl \
 
 RUN chown www-data:www-data -R /var/www/html/
 
-EXPOSE 80 443```
+EXPOSE 80 443
+```
 
 Then, run `bin/up -d` to rebuild the Docker image.
