@@ -1,9 +1,9 @@
 By default, WP-Docker will run the localhost with PHP 7.2. If you'd like to switch the PHP version, you can change image defined in the `Dockerfile` to another PHP-Apache image available in [WP-Docklines](https://hub.docker.com/r/tfirdaus/wp-docklines/) lineup.
 
-- tfirdaus/wp-docklines:php5.6-apache
-- tfirdaus/wp-docklines:php7.0-apache
-- tfirdaus/wp-docklines:php7.1-apache
-- tfirdaus/wp-docklines:php7.2-apache
+- `tfirdaus/wp-docklines:php5.6-apache`
+- `tfirdaus/wp-docklines:php7.0-apache`
+- `tfirdaus/wp-docklines:php7.1-apache`
+- `tfirdaus/wp-docklines:php7.2-apache`
 
 Here is an example of changing it to PHP 5.6:
 
