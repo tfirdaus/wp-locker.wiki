@@ -3,12 +3,12 @@
 Simply type the following command to get started:
 
 ```
-bin/start --https
+bash bin/start.sh --https
 ```
 
 This command will install WordPress and switch the URLs on the site will load over `https://` to avoid [Mixed Content error](https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content).
 
-However, one problem with a self-signed SSL certificate is that the browsers will not trust it, as the certificate is not signed from an _unauthenticated_ source. You'll likely see an error message when viewing the localhost in the browser.
+However, one problem with a self-signed SSL certificate is that the browsers will not trust it, as the certificate is not signed from a _unauthenticated_ source. You'll likely see an error message when viewing the localhost in the browser.
  To get the browsers to trust the self-signed certificate, follow these steps :
 
 ### macOS
